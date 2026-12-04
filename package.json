@@ -43,7 +43,7 @@
         "@types/react-dom": "^19.3.0",
         "@vite-pwa/assets-generator": "^2.0.0",
         "@vitejs/devtools": "^0.8.2",
-        "@vitejs/devtools-oxc": "^0.8.2",
+        "@vitejs/devtools-oxc": "^0.8.3",
         "@vitejs/devtools-rolldown": "^0.8.2",
         "@vitejs/devtools-vite": "^0.8.2",
         "@vitejs/devtools-vitest": "^0.8.2",
