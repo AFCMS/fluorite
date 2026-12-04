@@ -55,7 +55,7 @@
         "husky": "^9.1.7",
         "jsdom": "^31.0.0",
         "oxc-transform-react": "^0.157.0",
-        "oxfmt": "^0.77.0",
+        "oxfmt": "^0.80.0",
         "oxlint": "^1.92.0",
         "oxlint-tsgolint": "^7.0.2006",
         "typescript": "~7.0.2",
